@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Rediet Mulualem — Data Science Student</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">Rediet Mulualem</a>
+      <nav class="nav" id="nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Hi, I'm Rediet Mulualem</h1>
+          <p class="lead">Data Science student turning data into insights using Python, ML and visualization.</p>
+          <div class="hero-cta">
+            <a class="btn primary" href="#projects">See Projects</a>
+            <a class="btn ghost" href="#" id="download-cv">Download CV</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="avatar" aria-hidden="true"></div>
+          <ul class="stats">
+            <li><strong>Python</strong><span>Advanced</span></li>
+            <li><strong>Machine Learning</strong><span>Intermediate</span></li>
+            <li><strong>Visualization</strong><span>Matplotlib, Seaborn</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="container about" id="about">
+      <h2>About Me</h2>
+      <p>I am a Data Science student focused on applied machine learning, data cleaning, feature engineering, and clear data visualization. I enjoy building projects that solve real problems and communicating results effectively.</p>
+    </section>
+
+    <section class="container skills" id="skills">
+      <h2>Skills</h2>
+      <div class="skill-grid">
+        <div class="skill"><h3>Python</h3><p>Pandas, NumPy, scikit-learn, Jupyter</p></div>
+        <div class="skill"><h3>Machine Learning</h3><p>Supervised & unsupervised learning, evaluation</p></div>
+        <div class="skill"><h3>Visualization</h3><p>Matplotlib, Seaborn, Plotly</p></div>
+        <div class="skill"><h3>Data Wrangling</h3><p>Cleaning, EDA, feature engineering</p></div>
+      </div>
+    </section>
+
+    <section class="container projects" id="projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3>Classification Model</h3>
+          <p>Built a classification model with feature engineering and cross-validation to predict outcomes.</p>
+          <a class="btn small" href="#">Details</a>
+        </article>
+        <article class="project-card">
+          <h3>Interactive Dashboard</h3>
+          <p>Visualization dashboard using Plotly to explore key metrics and trends.</p>
+          <a class="btn small" href="#">Details</a>
+        </article>
+        <article class="project-card">
+          <h3>Time-series Forecast</h3>
+          <p>Experimented with ARIMA and ML-based forecasting for short-term predictions.</p>
+          <a class="btn small" href="#">Details</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="container contact" id="contact">
+      <h2>Contact</h2>
+      <p>Interested in collaborating? Send me a message.</p>
+      <form id="contact-form">
+        <input type="text" name="name" placeholder="Your name" required>
+        <input type="email" name="email" placeholder="you@email.com" required>
+        <textarea name="message" rows="4" placeholder="Message"></textarea>
+        <button class="btn primary" type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Rediet Mulualem — Data Science Student</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
